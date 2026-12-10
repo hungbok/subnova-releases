@@ -28,6 +28,8 @@
 - **영상 내장 자막 불러오기** — 영상을 먼저 열면 안에 든 자막을 자동으로 불러오고, 여러 개면 고를 수 있습니다
 - **가독성 자동 최적화** — 너무 긴 줄·지나친 줄바꿈을 고르게 정리하고, 긴 자막은 길이에 비례한 시간으로 나눕니다
 - **다양한 형식** — ASS/SSA, SRT, WebVTT, SAMI, TTML, SBV, MicroDVD, SCC, EBU STL, JSON/CSV 등 열기·저장·일괄 변환, Blu-ray/DVD 이미지 자막은 문자 인식(OCR)으로 가져오기(일본어 루비·세로쓰기 지원)
+- **이미지 자막 AI 인식** — Blu-ray/DVD 이미지 자막을 내장 OCR 외에 AI로도 읽습니다. 그래픽카드가 필요 없는 가벼운 신경망과 로컬 언어 모델 중에서 고르며, PC 사양에 맞는 모델을 권장합니다. 모델은 처음 쓸 때 내려받고 인식은 모두 PC 안에서 이루어집니다
+- **URL에서 영상 열기** — 영상 파일·스트림 링크나 영상 사이트 주소의 영상을 가져와 로컬 파일처럼 씁니다(파형, 일본어 음성으로 자막 만들기 포함)
 - **싱크 도구** — 시간 이동, 프레임 레이트 변환, 속도 변경, 두 지점 동기화, 다른 자막을 기준으로 동기화
 - 다크/라이트 테마, 여러 창, 자동 업데이트, 파일 연결, 한국어·English·日本語·简体中文·繁體中文
 
@@ -59,6 +61,8 @@ Edit position, rotation, clips and drawings with the mouse right on the video, a
 - **Subtitles inside videos** — open a video first and its subtitles load automatically; choose one when there are several
 - **Readability optimizer** — evens out lines that are too long or broken too often, and splits long subtitles with time in proportion to their length
 - **Many formats** — open, save and batch-convert ASS/SSA, SRT, WebVTT, SAMI, TTML, SBV, MicroDVD, SCC, EBU STL, JSON/CSV and more; import Blu-ray/DVD image subtitles with OCR (Japanese ruby and vertical text supported)
+- **AI recognition of image subtitles** — read Blu-ray/DVD image subtitles with AI as well as the built-in OCR: a light network that needs no graphics card, or a local language model, with the model that suits your PC recommended. Models are downloaded on first use and everything is recognized on your PC
+- **Open a video from a URL** — fetch the video behind a file or stream link or a video site address and use it like a local file (waveform and Japanese speech to subtitles included)
 - **Sync tools** — shift, frame-rate conversion, speed change, two-point sync, sync to another subtitle
 - Dark/light themes, multiple windows, auto-update, file associations; Korean, English, Japanese, Simplified and Traditional Chinese
 
