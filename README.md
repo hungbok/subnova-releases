@@ -30,6 +30,7 @@
 - **다양한 형식** — ASS/SSA, SRT, WebVTT, SAMI, TTML, SBV, MicroDVD, SCC, EBU STL, JSON/CSV 등 열기·저장·일괄 변환, Blu-ray/DVD 이미지 자막은 문자 인식(OCR)으로 가져오기(일본어 루비·세로쓰기 지원)
 - **이미지 자막 AI 인식** — Blu-ray/DVD 이미지 자막을 내장 OCR 외에 AI로도 읽습니다. 그래픽카드가 필요 없는 가벼운 신경망과 로컬 언어 모델 중에서 고르며, PC 사양에 맞는 모델을 권장합니다. 모델은 처음 쓸 때 내려받고 인식은 모두 PC 안에서 이루어집니다
 - **URL에서 영상 열기** — 영상 파일·스트림 링크나 영상 사이트 주소의 영상을 가져와 로컬 파일처럼 씁니다(파형, 일본어 음성으로 자막 만들기 포함)
+- **오래 걸리는 작업도 편하게** — 음성 인식·문자 인식·일괄 변환·번역은 중지하면 바로 멈추고, 그때까지의 결과를 적용하거나 멈춘 곳부터 이어서 할 수 있습니다. 창을 닫아도 계속 진행되며 하단 진행 표시줄을 누르면 다시 열립니다
 - **싱크 도구** — 시간 이동, 프레임 레이트 변환, 속도 변경, 두 지점 동기화, 다른 자막을 기준으로 동기화
 - 다크/라이트 테마, 여러 창, 자동 업데이트, 파일 연결, 한국어·English·日本語·简体中文·繁體中文
 
@@ -63,6 +64,7 @@ Edit position, rotation, clips and drawings with the mouse right on the video, a
 - **Many formats** — open, save and batch-convert ASS/SSA, SRT, WebVTT, SAMI, TTML, SBV, MicroDVD, SCC, EBU STL, JSON/CSV and more; import Blu-ray/DVD image subtitles with OCR (Japanese ruby and vertical text supported)
 - **AI recognition of image subtitles** — read Blu-ray/DVD image subtitles with AI as well as the built-in OCR: a light network that needs no graphics card, or a local language model, with the model that suits your PC recommended. Models are downloaded on first use and everything is recognized on your PC
 - **Open a video from a URL** — fetch the video behind a file or stream link or a video site address and use it like a local file (waveform and Japanese speech to subtitles included)
+- **Long jobs made easy** — speech recognition, OCR, batch conversion and translation stop the moment you press Stop; apply what was done so far or continue from where it stopped. They keep running when their window is closed, and clicking the progress bar in the status bar opens it again
 - **Sync tools** — shift, frame-rate conversion, speed change, two-point sync, sync to another subtitle
 - Dark/light themes, multiple windows, auto-update, file associations; Korean, English, Japanese, Simplified and Traditional Chinese
 
